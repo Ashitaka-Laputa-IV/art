@@ -1,0 +1,87 @@
+# 编译生成的文件
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.meta
+
+# 构建目录
+build/
+cmake-build-*/
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+x64/
+DebugARM/
+ReleaseARM/
+x86/
+.vs/
+.vscode/
+
+# IDE文件
+*.vcxproj*
+*.sln
+*.cbp
+*.workspace
+*.sublime-*
+*.code-workspace
+
+# 临时文件
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# 日志文件
+*.log
+
+# 测试输出
+test_results/
+coverage/
+*.gcda
+*.gcno
+*.lcov
+
+# 依赖文件
+*.d
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# 包管理器
+vcpkg_installed/
+ Conanfile.lock
+conanbuildinfo.*
+
+# 文档生成
+doxygen/
+html/
+latex/
+
+# 性能分析
+*.prof
+*.pgc
+*.pgd
+*.ps
+
+# 其他
+*.orig
+*.rej
+*.bak
+*.patch
